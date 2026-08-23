@@ -1,0 +1,7 @@
+{
+  "name": "Sky View Resort",
+  "description": "Modern hotel resort website, accommodation booking, restaurant ordering, and full CMS management system for Sky View Resort in Seven to Seven area, Rwanda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
