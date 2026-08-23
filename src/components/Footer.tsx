@@ -1,6 +1,7 @@
 import React from 'react';
 import { useResort } from '../context/ResortContext';
 import { getWhatsAppLink, getPhoneLink } from '../utils/formatters';
+import { Logo } from './Logo';
 import {
   Compass,
   Phone,
@@ -31,9 +32,7 @@ export const Footer: React.FC = () => {
           {/* Brand Column */}
           <div className="space-y-4">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-600 to-amber-900 flex items-center justify-center text-white shadow-md">
-                <Compass className="w-6 h-6 text-amber-300" />
-              </div>
+              <Logo size="md" variant="circle-emblem" />
               <div>
                 <span className="font-serif-luxury text-xl font-bold text-white block leading-none">
                   {settings?.resortName || 'Sky View Resort'}

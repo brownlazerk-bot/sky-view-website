@@ -17,6 +17,7 @@ import {
   getPhoneLink
 } from '../../utils/formatters';
 import { api } from '../../services/api';
+import { Logo } from '../Logo';
 import {
   LayoutDashboard,
   CalendarCheck,
@@ -183,16 +184,18 @@ export const AdminDashboard: React.FC = () => {
     return (
       <div className="min-h-[85vh] flex items-center justify-center p-4 bg-stone-950 text-stone-200">
         <div className="bg-stone-900 w-full max-w-md p-8 rounded-3xl border border-stone-800 shadow-2xl space-y-6">
-          <div className="text-center space-y-2">
-            <div className="w-14 h-14 rounded-2xl bg-amber-700 text-white flex items-center justify-center mx-auto shadow-lg">
-              <Shield className="w-7 h-7" />
+          <div className="text-center space-y-3">
+            <div className="flex justify-center">
+              <Logo size="xl" variant="circle-emblem" />
             </div>
-            <h2 className="font-serif-luxury text-2xl font-bold text-white">
-              Sky View Resort Portal
-            </h2>
-            <p className="text-xs text-stone-400">
-              Management dashboard for owner, reception, and restaurant staff.
-            </p>
+            <div>
+              <h2 className="font-serif-luxury text-2xl font-bold text-white">
+                Sky View Resort Portal
+              </h2>
+              <p className="text-xs text-stone-400 mt-1">
+                Management dashboard for owner, reception, and restaurant staff.
+              </p>
+            </div>
           </div>
 
           {loginError && (
@@ -494,9 +497,7 @@ export const AdminDashboard: React.FC = () => {
       {/* Admin Top Bar */}
       <div className="bg-stone-950 border-b border-stone-800 px-4 sm:px-6 lg:px-8 py-4 flex flex-wrap justify-between items-center gap-4">
         <div className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-xl bg-amber-700 flex items-center justify-center text-white shadow-md">
-            <Shield className="w-5 h-5" />
-          </div>
+          <Logo size="md" variant="circle-emblem" />
           <div>
             <h1 className="font-serif-luxury text-xl font-bold text-white">
               Sky View Resort — Management Portal

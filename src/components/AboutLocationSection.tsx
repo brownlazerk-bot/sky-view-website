@@ -1,6 +1,7 @@
 import React from 'react';
 import { useResort } from '../context/ResortContext';
 import { getWhatsAppLink, getPhoneLink } from '../utils/formatters';
+import { Logo } from './Logo';
 import {
   MapPin,
   Compass,
@@ -29,8 +30,8 @@ export const AboutLocationSection: React.FC = () => {
         {/* Story Section */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center mb-20">
           <div className="space-y-6">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-100 text-amber-900 text-xs font-semibold uppercase tracking-wider">
-              <Compass className="w-3.5 h-3.5 text-amber-700" />
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-50 border border-amber-200 text-amber-950 text-xs font-semibold uppercase tracking-wider">
+              <Logo size="sm" variant="circle-icon" />
               <span>Authentic Rwandan Hospitality</span>
             </div>
 

@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { useResort } from '../context/ResortContext';
 import { getWhatsAppLink, getPhoneLink } from '../utils/formatters';
+import { Logo } from './Logo';
 import {
   Phone,
   MessageCircle,
@@ -80,8 +81,8 @@ export const Navbar: React.FC = () => {
               onClick={() => handleNavClick('home')}
               className="flex items-center gap-3 text-left group cursor-pointer"
             >
-              <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-amber-600 via-amber-700 to-amber-900 border border-amber-500/30 flex items-center justify-center text-white shadow-md group-hover:scale-105 transition-transform backdrop-blur-sm">
-                <Compass className="w-6 h-6 text-amber-200" />
+              <div className="group-hover:scale-105 transition-transform drop-shadow-md">
+                <Logo size="md" variant="circle-emblem" />
               </div>
               <div>
                 <span className="font-serif-luxury text-2xl font-bold tracking-tight text-white group-hover:text-amber-300 transition-colors block leading-none drop-shadow-xs">

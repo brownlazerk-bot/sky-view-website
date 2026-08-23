@@ -3,6 +3,7 @@ import { useResort } from '../context/ResortContext';
 import { FoodOrder, OrderStatus } from '../types';
 import { formatRWF, getWhatsAppLink, getPhoneLink } from '../utils/formatters';
 import { api } from '../services/api';
+import { Logo } from './Logo';
 import {
   X,
   Trash2,
@@ -209,10 +210,8 @@ _📎 Note: I am attaching my payment confirmation screenshot to this WhatsApp c
       >
         {/* Drawer Header */}
         <div className="p-5 bg-stone-900 text-white flex justify-between items-center border-b border-stone-800">
-          <div className="flex items-center gap-2">
-            <div className="p-2 rounded-lg bg-amber-600/30 text-amber-400">
-              <ShoppingBag className="w-5 h-5" />
-            </div>
+          <div className="flex items-center gap-3">
+            <Logo size="sm" variant="circle-icon" />
             <div>
               <h3 className="font-serif-luxury text-lg font-bold">
                 {placedOrder

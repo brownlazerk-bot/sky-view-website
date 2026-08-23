@@ -3,6 +3,7 @@ import { useResort } from '../context/ResortContext';
 import { Apartment, Room, Booking } from '../types';
 import { formatRWF, formatDate, getWhatsAppLink, getPhoneLink } from '../utils/formatters';
 import { api } from '../services/api';
+import { Logo } from './Logo';
 import {
   X,
   Calendar,
@@ -390,7 +391,7 @@ _📎 Note: I am attaching my payment confirmation screenshot to this WhatsApp c
             <div className="bg-stone-900 text-white p-6 sm:p-7">
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-2 text-amber-400 text-xs font-semibold uppercase tracking-wider mb-1">
-                  <Sparkles className="w-3.5 h-3.5" />
+                  <Logo size="sm" variant="circle-icon" />
                   <span>Reserve & Pay First</span>
                 </div>
                 <div className="flex items-center gap-1 text-xs text-stone-400 font-medium">

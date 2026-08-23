@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { useResort } from '../context/ResortContext';
 import { getWhatsAppLink, getPhoneLink, getTodayString, getTomorrowString } from '../utils/formatters';
+import { Logo } from './Logo';
 import {
   Calendar,
   UtensilsCrossed,
@@ -145,6 +146,15 @@ export const HeroSection: React.FC = () => {
       {/* Main Hero Content */}
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8 flex-1 flex flex-col justify-center">
         <div className="max-w-3xl space-y-6">
+          {/* Circular Brand Emblem Badge */}
+          <div className="inline-flex items-center gap-3 px-4 py-2 rounded-full bg-stone-900/70 border border-amber-500/40 backdrop-blur-md shadow-lg animate-in fade-in slide-in-from-bottom-2">
+            <Logo size="sm" variant="circle-emblem" />
+            <div className="flex flex-col text-left">
+              <span className="text-xs font-bold text-white tracking-wide uppercase">Sky View Resort</span>
+              <span className="text-[10px] text-amber-400 font-semibold tracking-wider uppercase">Seven to Seven • Rwanda</span>
+            </div>
+          </div>
+
           {/* Main Title & Tagline */}
           <h1 className="font-serif-luxury text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-white leading-tight">
             {settings?.heroTitle || 'Relax. Stay. Dine. Enjoy.'}
